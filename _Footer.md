@@ -1,0 +1,1 @@
+This wiki is generated from [`docs/design`](https://github.com/Aurora-StFM/SomethingOS/tree/somethingos-24.0/docs/design) in the repository. Edit the files there; changes made directly in the wiki are overwritten.
